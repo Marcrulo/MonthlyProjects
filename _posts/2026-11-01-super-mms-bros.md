@@ -8,7 +8,10 @@ math: false
 
 [Github repo here](https://github.com/Marcrulo/SuperMMSBros)
 
-[Game download - TBA]('/')
+[Play online]('https://marcrulo.github.io/SuperMMSBros/')
+
+[Play locally]('https://github.com/Marcrulo/SuperMMSBros/releases')
+
 
 ## [](#prologue)Prologue
 As you can tell from last month's project, I'm in the mood for making games, hence I'll do that again! I have always wanted to create a game similar to Super Smash Bros, but it takes forever to build anything remotely playable, if you were to create it from scratch. But with AI, I can get my vision into the world. The vision for this game was to make it a tribute to the existing game, while also being a shitpost, with a bunch of inside jokes. The characters are meant to be recognizable to my friends from middle school, and is meant for fun. It was super fun to make, and will hopefully be more fun to share with them.
