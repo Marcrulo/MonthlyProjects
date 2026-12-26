@@ -8,6 +8,9 @@ math: false
 
 [Github repo](https://github.com/Marcrulo/PianoChordsApp)
 
+[App download](https://github.com/Marcrulo/PianoChordsApp/releases/latest/download/PianoChords.apk)
+
+
 ## [](#prologue)Prologue
 I'm gonna be honest - I had more ambitious plans for this month, but it has been a surprisingly busy December this year. To stay on schedule, I built an app I have wanted for some time now. You see, I like playing songs on piano - not those classical pieces. SONGS! But I need chords for those. The best website for displaying chords alongside is [Ultimate Guitar](https://www.ultimate-guitar.com/), a website meant for guitar chords that include piano as well. It is qutie annoying to use on the phone, especially since its filled with ads. So now I created a super simple ad free version. Not only that, but I also added a feature for ***inverting chords*** to optimize for minimal hand movement. This basically means that instead of playing all chords in the root position, the entire chord is *moved* left or right, moving the left- or rightmost key up an octave. 
 
