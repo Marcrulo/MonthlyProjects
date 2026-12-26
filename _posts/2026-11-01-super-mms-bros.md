@@ -8,9 +8,9 @@ math: false
 
 [Github repo here](https://github.com/Marcrulo/SuperMMSBros)
 
-[Play online]('https://marcrulo.github.io/SuperMMSBros/')
+[Play online](https://marcrulo.github.io/SuperMMSBros/)
 
-[Play locally]('https://github.com/Marcrulo/SuperMMSBros/releases')
+[Play locally](https://github.com/Marcrulo/SuperMMSBros/releases)
 
 
 ## [](#prologue)Prologue
